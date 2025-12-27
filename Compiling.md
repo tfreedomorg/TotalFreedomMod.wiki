@@ -3,14 +3,14 @@ This guide will walk a novice Minecraft player through the process of compiling 
 In this guide, "compiling a program" refers to the process of translating the source code and converting it to bytecode to be read by the server runtime.  For a more detailed explanation, refer to the Oracle Java article: [Compiling; Running a Simple Program](https://www.oracle.com/java/technologies/compile.html)
 
 ### Why do I need to compile?
-Unlike most Minecraft plugins where you can just downloaded a `.jar` (binary) file, TotalFreedomMod's license requires that it be distributed as source code only.
+Unlike most Minecraft plugins where you can just downloaded a `.jar` binary file, TotalFreedomMod's license requires that it be distributed as source code only.
 
 > Redistributions of This Software must solely occur in Source form. Redistribution in Object form is prohibited without prior written permission from the Licensor.<br/>*§ 2.1 of the [TotalFreedom General License](https://github.com/tfreedomorg/TotalFreedomMod/blob/devel/LICENSE.md)*
 
 This means that you need to compile the source code into a working plugin yourself.  For those of you who have never compiled a plugin before: this may seem like a difficult task, but it is actually very straightforward if you pay attention to the nature of the task at hand.
 
 ### Specifications
-| Component | Version details |
+| Component | Details |
 | - | - |
 | Java version | 21 (required) |
 | Build system | Gradle 8.10.2 (not required, standard) |
@@ -39,7 +39,7 @@ Here are some of the most common distributions:
 To verify your installation, open a terminal (or command prompt) and type `java -version`, which should output version 21.
 
 ## Obtaining the source code
-Naturally, the TotalFreedomMod source code should be obtained from its GitHub repository (which is here).  We recommend that you use Git in order to maintain headache-free version control.
+Naturally, the TotalFreedomMod source code should be obtained from its GitHub repository (which is here).  We recommend that you use [Git](https://git-scm.com/) in order to maintain headache-free version control.
 
 ```bash
 git clone https://github.com/tfreedomorg/TotalFreedomMod.git
