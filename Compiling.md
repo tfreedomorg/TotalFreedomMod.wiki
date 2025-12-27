@@ -62,6 +62,15 @@ The first time that you run this command, it will download the Gradle build tool
 Once the build completes successfully, you'll see `BUILD SUCCESSFUL`.  If your build doesn't complete successfully, consider troubleshooting online (Gradle is a widely-used tool) or, if you believe the build error to be specific to TotalFreedomMod, then don't hesitate to [open an issue](https://github.com/tfreedomorg/TotalFreedomMod/issues/new).
 
 ### Common build errors
-* **`java: command not found` or `'java' is not recognized`** — Java isn't properly installed or isn't located in your system PATH. Reinstall Java and make sure to check "Add to PATH" during installation.
-* **`Could not find or load main class org.gradle.wrapper.GradleWrapperMain`** — The Gradle wrapper files are missing; re-download the source code.
-* **`Permission denied`** — Make sure the Gradle wrapper is executable with `chmod +x gradlew` (or "Run as Administrator" on Windows).
+* `java: command not found` or `'java' is not recognized` — Java isn't properly installed or isn't located in your system PATH. Reinstall Java and make sure to check "Add to PATH" during installation.
+* `Could not find or load main class org.gradle.wrapper.GradleWrapperMain` — The Gradle wrapper files are missing; re-download the source code.
+* `Permission denied` — Make sure the Gradle wrapper is executable with `chmod +x gradlew` (or "Run as Administrator" on Windows).
+
+## Using your build
+After a successful build, your compiled plugin `.jar` binary file should be located at:
+
+```
+TotalFreedomMod/build/libs/TotalFreedomMod-1.2.3.jar (your version here)
+```
+
+From this point onwards, you may copy the newly-compiled `.jar` binary file to your server's `plugins/` directory, restart the server, and you should hopefully find success thereafter in running the plugin on your server.
